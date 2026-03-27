@@ -228,6 +228,8 @@
 
   .hero-actions > a {
     width: 100%;
+    height: 48px;
+    font-size: 17px;
   }
 
   .hero-image-blob {
@@ -235,16 +237,28 @@
   }
 
   .hero-image-frame {
-    bottom: -10px;
+    bottom: -15px;
     width: 95%;
-    padding: 10px;
-    height: 100px;
+    padding: 12px;
+    height: 110px;
   }
   
   .hero-bg-ellipse {
     width: 300px;
     height: 300px;
     top: 100px;
+  }
+
+  /* Specific fix for large Ultra phones to prevent excessive overlap */
+  @media (min-width: 390px) {
+    .cake-img {
+      margin-top: 5%;
+      transform: translateY(-10px);
+    }
+    
+    .hero-image-frame {
+      bottom: -25px;
+    }
   }
 }
 

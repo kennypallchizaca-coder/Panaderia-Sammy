@@ -159,10 +159,14 @@
 @media (max-width: 480px) {
   .best-sellers-track {
     grid-template-columns: 1fr 1fr;
-    gap: 16px;
+    gap: 20px;
   }
   
   .product-img-shadow {
-    margin-bottom: 12px;
+    margin-bottom: 14px;
+  }
+
+  .rating-text, .product-weight {
+    font-size: 15px;
   }
 }
