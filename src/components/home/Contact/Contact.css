@@ -1,0 +1,224 @@
+.contact {
+  position: relative;
+  padding: 80px 0;
+  background-color: var(--color-bg-white);
+  overflow: hidden;
+}
+
+.contact-container {
+  position: relative;
+  z-index: 2;
+  text-align: center;
+}
+
+.contact-header-wrapper {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 32px;
+  margin-bottom: 32px;
+}
+
+.contact-separator-line {
+  width: 124px;
+  height: 1px;
+  background-color: var(--color-line);
+}
+
+.contact-title {
+  font-family: var(--font-heading);
+  font-weight: 800;
+  font-size: 44px;
+  color: var(--color-primary);
+  letter-spacing: 0.44px;
+}
+
+.contact-details {
+  display: flex;
+  justify-content: center;
+  gap: 48px;
+  flex-wrap: wrap;
+  margin-bottom: 16px;
+}
+
+.contact-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 14px;
+  color: inherit;
+  padding: 12px 20px;
+  border-radius: var(--radius-sm);
+  transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+.contact-item:hover {
+  background-color: var(--color-primary-light);
+  transform: translateY(-2px);
+}
+
+.contact-icon-wrapper {
+  background-color: var(--color-secondary-soft);
+  color: var(--color-primary);
+  width: 42px;
+  height: 42px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  transition: transform 0.3s ease, background-color 0.3s ease;
+}
+
+.contact-item:hover .contact-icon-wrapper {
+  transform: scale(1.1);
+  background-color: var(--color-secondary);
+}
+
+.contact-info {
+  font-family: var(--font-heading);
+  font-size: 22px;
+  font-weight: 400;
+  color: var(--color-text-main);
+  letter-spacing: 0.22px;
+}
+
+.contact-note {
+  font-family: var(--font-heading);
+  font-weight: 300;
+  font-size: 20px;
+  color: var(--color-primary);
+  margin: 0 auto 60px;
+  max-width: 680px;
+  line-height: normal;
+  letter-spacing: 0.2px;
+}
+
+.latest-collection-section {
+  text-align: left;
+  padding-top: 60px;
+}
+
+.collection-header {
+  font-family: var(--font-heading);
+  font-weight: 700;
+  font-size: 44px;
+  color: var(--color-primary);
+  margin-bottom: 28px;
+}
+
+.collection-track-container {
+  display: grid;
+  grid-template-columns: 86px 1fr;
+  background-color: transparent;
+  width: 100%;
+  gap: 0;
+}
+
+.collection-sidebar {
+  background-color: #000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 12px 0 0 12px;
+}
+
+.sidebar-text {
+  font-family: var(--font-brand);
+  font-weight: 900;
+  font-size: 42px;
+  color: #fff;
+  writing-mode: vertical-rl;
+  transform: rotate(180deg);
+  letter-spacing: 0.2em;
+  padding: 20px 0;
+}
+
+.collection-gallery {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 12px;
+  padding: 0 0 0 12px;
+}
+
+.gallery-item {
+  border-radius: 8px;
+  overflow: hidden;
+  aspect-ratio: 0.82;
+  transition: transform 0.4s ease;
+}
+
+.gallery-item:hover {
+  transform: translateY(-5px);
+}
+
+.gallery-img-wrapper {
+  width: 100%;
+  height: 100%;
+}
+
+.gallery-item img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.6s ease;
+}
+
+.gallery-item:hover img {
+  transform: scale(1.08);
+}
+
+@media (max-width: 1100px) {
+  .collection-gallery {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .contact {
+    padding: 60px 0;
+  }
+
+  .contact-title {
+    font-size: 30px;
+  }
+
+  .contact-details {
+    gap: 20px;
+  }
+
+  .contact-info {
+    font-size: 16px;
+  }
+
+  .collection-header {
+    font-size: 28px;
+    margin-bottom: 30px;
+  }
+
+  .collection-track-container {
+    padding: 30px;
+    flex-direction: column;
+  }
+
+  .collection-bg-text {
+    position: relative;
+    left: 0;
+    top: 0;
+    transform: none;
+    font-size: 40px;
+    margin-bottom: 20px;
+    text-align: center;
+    width: 100%;
+  }
+
+  .collection-gallery {
+    padding-left: 0;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+  }
+}
+
+@media (max-width: 480px) {
+  .collection-gallery {
+    grid-template-columns: 1fr;
+  }
+}
