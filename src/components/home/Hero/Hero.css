@@ -37,21 +37,21 @@
 .hero-title {
   font-family: var(--font-heading);
   font-weight: 700;
-  font-size: 44px;
-  line-height: normal;
+  font-size: clamp(2.25rem, 8vw, 2.75rem);
+  line-height: 1.1;
   color: var(--color-primary);
-  margin-bottom: 32px;
+  margin-bottom: 24px;
   letter-spacing: -0.04em;
 }
 
 .hero-description {
   font-family: var(--font-heading);
   font-weight: 400;
-  font-size: 24px;
+  font-size: clamp(1rem, 4vw, 1.5rem);
   color: var(--color-text-main);
-  line-height: 1.6;
+  line-height: 1.5;
   max-width: 535px;
-  margin-bottom: 42px;
+  margin-bottom: 32px;
 }
 
 .hero-actions {
@@ -110,13 +110,14 @@
 
 .hero-image-stage {
   position: relative;
-  width: min(760px, 100%);
+  width: 100%;
+  max-width: 760px;
   margin-left: auto;
 }
 
 .hero-image-blob {
   position: absolute;
-  inset: -40px -40px -40px 100px;
+  inset: -10% -10% -10% 10%;
   border-radius: 50%;
   background-color: #f6ebd8;
   opacity: 0.6;
@@ -126,10 +127,11 @@
 .cake-img {
   position: relative;
   z-index: 2;
-  width: 860px;
-  max-width: none;
-  margin-right: -120px;
-  margin-top: -60px;
+  width: 100%;
+  max-width: 860px;
+  height: auto;
+  margin-right: -10%;
+  margin-top: -5%;
   object-fit: contain;
   filter: drop-shadow(0 30px 60px rgba(71, 30, 20, 0.22));
 }
@@ -172,36 +174,25 @@
   transform: scale(1.1);
 }
 
-@media (max-width: 1400px) {
-  .hero-bg-ellipse {
-    right: -220px;
-  }
-}
-
-@media (max-width: 1200px) {
-  .hero-title {
-    font-size: 48px;
-  }
-}
-
 @media (max-width: 1024px) {
   .hero {
-    padding: 130px 0 72px;
+    padding: 130px 0 60px;
   }
 
   .hero-container {
     grid-template-columns: 1fr;
     text-align: center;
-    gap: 30px;
+    gap: 40px;
   }
 
   .hero-text-block {
     align-items: center;
-    padding-top: 18px;
+    padding-top: 0;
   }
 
-  .hero-kicker {
-    justify-content: center;
+  .hero-description {
+    margin-left: auto;
+    margin-right: auto;
   }
 
   .hero-actions {
@@ -213,65 +204,48 @@
     min-height: 0;
   }
 
-  .hero-title {
-    font-size: 40px;
-    max-width: 620px;
-  }
-
-  .hero-description {
-    font-size: 16px;
-    max-width: 560px;
-  }
-
   .hero-image-stage {
-    width: min(640px, 100%);
+    margin: 0 auto;
   }
 
-  .hero-image-blob {
-    inset: 44px 18px 96px 70px;
+  .cake-img {
+    margin-right: 0;
+    margin-top: 0;
   }
 }
 
-@media (max-width: 640px) {
+@media (max-width: 480px) {
   .hero {
-    padding-top: 112px;
-  }
-
-  .hero-bg-ellipse {
-    top: 20px;
-    right: -220px;
-    width: 520px;
-    height: 460px;
-  }
-
-  .hero-title {
-    font-size: 34px;
+    padding-top: 110px;
+    padding-bottom: 40px;
   }
 
   .hero-actions {
+    flex-direction: column;
     width: 100%;
+    gap: 12px;
   }
 
-  .hero-actions .btn-primary,
-  .hero-actions .btn-secondary {
+  .hero-actions > a {
     width: 100%;
-    justify-content: center;
   }
 
   .hero-image-blob {
-    inset: 38px 0 82px 24px;
+    inset: 5%;
   }
 
-  .hero-bites {
-    position: static;
-    margin-top: -8px;
-    justify-content: center;
-    flex-wrap: wrap;
+  .hero-image-frame {
+    bottom: -10px;
+    width: 95%;
+    padding: 10px;
+    height: 100px;
   }
-
-  .hero-bite {
-    width: 58px;
-    height: 58px;
+  
+  .hero-bg-ellipse {
+    width: 300px;
+    height: 300px;
+    top: 100px;
   }
 }
+
 
